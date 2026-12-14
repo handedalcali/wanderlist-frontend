@@ -71,7 +71,3 @@ Uygulama ilk açıldığında **Paris, Kapadokya, Bali, Kyoto, Köln, Los Angele
 Yedi şehrin fotoğrafları **projenin içindeki `public/photos/` klasöründe JPG dosyaları olarak bulunur.** Fotoğraflar internetten rastgele aranmaz; doğrudan bu klasörden yüklenir.
 
 Seyahatler, etkinlikler ve harcamalar tarayıcıda saklanır. **Ayarlar & Veriler** bölümünden JSON yedeği alabilir, geri yükleyebilir veya örnek verilere dönebilirsin. Verileri sıfırlamak kişisel kayıtları da siler; önce yedek almak gerekir.
-
-Bu bir frontend projesidir; canlı uçuş/otel rezervasyonu, döviz kuru veya harita üzerinden yol tarifi sunmaz. Bütçe tutarları Türk lirasıyla gösterilir. Yayınlamadan önce fotoğrafların kullanım izinlerini ve gerekiyorsa kaynak atıflarını kontrol etmek gerekir.
-
-**Teslim notu:** `screenshots/` klasöründeki PNG'ler önceki tasarımdan kalmış olabilir. Software Persona formuna yüklemeden önce fotoğrafların göründüğü güncel uygulamadan en az bir yeni ekran görüntüsü alınmalıdır. Ayrıca public GitHub deposu ve çalışan Netlify (veya muadili) bağlantısı gereklidir.
